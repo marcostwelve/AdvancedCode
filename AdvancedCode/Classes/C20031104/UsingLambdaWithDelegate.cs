@@ -17,6 +17,14 @@ namespace AdvancedCode.Classes.C20031104
             writeTextInConsole("John");
             writeTextInConsole("Mary");
             writeTextInConsole("Peter");
+
+            writeTextInConsole = (message) => Console.WriteLine(message);
+            writeTextInConsole("This is a message for you!");
+
+            writeTextInConsole = (customerName) => Console.WriteLine($"Bye, {customerName}!");
+            writeTextInConsole("John");
+            writeTextInConsole("Mary");
+            writeTextInConsole("Peter");
         }
     }
 }
