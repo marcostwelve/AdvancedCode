@@ -10,7 +10,11 @@ using AdvancedCode.Classes.C20030802;
 using AdvancedCode.Classes.C20030803;
 using AdvancedCode.Classes.C20031103;
 using AdvancedCode.Classes.C20031104;
+using AdvancedCode.Classes.C20041302;
+using AdvancedCode.Classes.Test;
 using System;
+using System.Collections.Generic;
+using System.Linq;
 
 namespace AdvancedCode
 {
@@ -18,11 +22,13 @@ namespace AdvancedCode
     {
         static void Main(string[] args)
         {
-            IClassRoom classRoom = new UsingLambdaWithDelegate();
+            IClassRoom classRoom = new UsingLambda();
             classRoom.RunTest();
 
             Console.ReadLine();
-        } 
+        }
 
-    }  
+    }
+    
+    
 }
